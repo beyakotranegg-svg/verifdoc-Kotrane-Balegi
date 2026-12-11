@@ -1,23 +1,23 @@
 {
-  "groupe": 1,
+  "groupe": 3,
   "binome": [
     {
-      "nom": "Prénom NOM (membre A)",
+      "nom": "Beya KOTRANE",
       "emails_git": [
-        "a.nom@exemple.fr"
+        "beyakotranegg@gmail.com"
       ],
-      "compte": "compte-github-ou-gitlab-A"
+      "compte": "beyakotranegg-svg"
     },
     {
-      "nom": "Prénom NOM (membre B)",
+      "nom": "Mariem BALEGI",
       "emails_git": [
-        "b.nom@exemple.fr"
+        "meriem.balegi@etudiant-enit.utm.tn"
       ],
-      "compte": "compte-github-ou-gitlab-B"
+      "compte": "mariembalegi"
     }
   ],
-  "bibliotheque": "pint",
-  "version_bibliotheque": "0.24.4",
+  "bibliotheque": "simpy",
+  "version_bibliotheque": "4.1.2",
   "modeles": [
     {
       "role": "generation",
