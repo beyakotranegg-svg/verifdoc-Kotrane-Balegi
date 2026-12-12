@@ -46,3 +46,16 @@ qu'une hypothèse confirmée.
   | Q33 | `Environment.all_of` : « if all of » ; `Environment.any_of` : « if any of » | `AllOf` : « if all of » ; `AnyOf` : « if any of » |
 
 - **Non corrigé, à discuter** : Q22, Q23 et Q24 sont typées `defaut` mais portent sur un comportement (déclenchement automatique, `target` après la fin, durée de `is_alive`), pas sur une valeur par défaut ; les reclasser ferait passer `defaut` de 6 à 3 (minimum 6). Q18 : `contient` en minuscule (« maximum capacity ») contre « Maximum capacity » dans la doc, sans effet car `evaluer.py` normalise la casse.
+
+## 2026-12-13 · Membre B (Mariem BALEGI) · Compléter le corpus avec le guide utilisateur et les exemples
+- **Contexte** : le lot 1 demande de compléter les docstrings du kit avec le guide utilisateur et les exemples du dépôt. `data/corpus/simpy.jsonl` ne contenait que les 100 docstrings (4 009 mots). Or plusieurs questions portent sur des usages décrits surtout dans le guide (ex. Q17 : processus en attente quand toutes les places d'une ressource sont prises ; Q40 : processus en cours, `active_process`).
+- **Décision** : `scripts/completer_corpus.py` extrait de l'archive officielle 4.1.2 (MIT, SHA-256 vérifié) `simpy_intro/`, `topical_guides/` et `examples/` vers `data/corpus/simpy_guide.jsonl` (48 entrées, une par section de premier niveau ou par exemple). Écartés : `api_reference/` (doublon des docstrings), `about/`, `porting_from_simpy2.rst` (API de SimPy 2 disparue, risque de noms obsolètes) et les sections « What's Next ». Fichier séparé pour ne pas modifier les mesures des lots 2 et 4 déjà faites sur `simpy.jsonl`.
+- **Résultat** : corpus total 148 entrées, 20 056 mots, 34 790 tokens Qwen3 / 37 227 SmolLM2 (`resultats/taille_corpus.json`). Le guide multiplie par 5 la taille du corpus.
+- **Hypothèse (à tester au lot 4)** : ajouter le guide au découpage améliorera le rappel@5 des questions `reformulation` (formulées sans nom de fonction, donc plus proches de la prose du guide) d'au moins 10 points, sans gain sur `exception` et `defaut`, dont la réponse est dans les docstrings.
+- **Risque** : les sections longues (`resources#Resources`, 1 245 mots ; `monitoring`, 1 333 mots) devront passer par le découpage en fenêtres.
+
+## 2026-12-13 · Membre B (Mariem BALEGI) · Vrai ou inventé : conclusion sur la détection par probabilité
+- **Contexte** : `resultats/vrai_faux.md` donnait le taux de préférence (16/20) sans répondre à la question du sujet.
+- **Hypothèse (écrite avant le calcul)** : si un seuil absolu de log-probabilité séparait vrais et faux noms, on dépasserait 80 % de noms bien classés sur les 40.
+- **Résultat** : réfutée. Meilleur seuil 26/40 (65 %). 15 vrais noms sur 20 sont moins probables que le faux nom le plus probable. 5 des 16 succès par paire ont un écart < 0,2 nat.
+- **Décision** : la probabilité reste au plus un signal d'alerte ; l'existence d'un symbole sera vérifiée par introspection (`evaluer.py`, outils de l'agent) et par citation d'un passage.

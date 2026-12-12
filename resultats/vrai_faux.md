@@ -16,3 +16,14 @@ SmolLM2-135M préfère le vrai nom dans 16 cas sur 20 (80 %). La somme peut pén
 | VF10 | Event.succeed | −9,327 | resolve | −8,576 |
 
 Chaque ligne correspond à une préférence erronée entre deux candidats imposés. Ces scores ne mesurent pas la fréquence des hallucinations en génération libre. Les paires et leurs contextes ont été choisis pour cette expérience et ne forment pas un échantillon aléatoire.
+
+## Conclusion : la probabilité seule ne détecte pas les hallucinations
+
+Les chiffres ci-dessous sont recalculés à partir de `resultats/vrai_faux.jsonl` (écart = log-probabilité du vrai nom − celle du nom inventé, en nats).
+
+- **Comparer deux candidats ne suffit déjà pas.** Le modèle se trompe 4 fois sur 20 (VF06, VF08, VF09, VF10), et 5 de ses 16 « bonnes » réponses le sont avec un écart inférieur à 0,2 nat : VF14 `get`/`take` (0,01), VF19 `interrupt`/`cancel` (0,09), VF05 `process`/`start_process` (0,13), VF15 `put`/`append` (0,17), VF20 `sync`/`synchronize` (0,17). Seules 11 paires sur 20 sont tranchées nettement.
+- **Un seuil absolu est encore pire.** En génération, on n'a pas de paire : on voit un seul nom et sa probabilité. Sur les 40 noms, le meilleur seuil possible (log-prob ≥ −5,37) ne classe correctement que 26 noms sur 40 (65 %, contre 50 % au hasard). 15 vrais noms sur 20 ont une log-probabilité plus basse que celle du nom inventé le plus probable (`synchronize`, −4,03). Le vrai nom le moins probable, `any_of` (−17,11), l'est bien moins que presque tous les noms inventés.
+- **Pourquoi.** La probabilité mesure ce qui est *courant dans le code en général*, pas ce qui *existe dans SimPy*. Les noms inventés suivent des conventions très répandues (`append`, `pop`, `cancel`, `acquire`, `new_event`, `wait_all`), alors que des noms propres à SimPy (`all_of`, `any_of`, `succeed`) sont rares dans les données d'entraînement. Le nombre de tokens joue aussi : la somme pénalise les noms longs, et `all_of`/`any_of` font 3 tokens.
+- **Conséquence pour VérifDoc.** Une faible probabilité peut servir de signal d'alerte, mais pas de preuve. Pour décider qu'un symbole existe, il faut une vérification externe : l'import ou l'introspection de la bibliothèque installée (`evaluer.py`, outils `signature` et `lister_membres` du lot 5), et la présence du nom dans un passage cité (RAG du lot 4).
+
+Limites : 20 paires choisies et non tirées au hasard, un seul modèle de 135 M paramètres, un seul contexte par paire. Un modèle plus gros connaîtrait probablement mieux SimPy, mais l'argument de fond (fréquent ≠ existant) reste valable.
