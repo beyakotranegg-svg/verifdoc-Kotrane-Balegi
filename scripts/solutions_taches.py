@@ -9,4 +9,21 @@ def simuler_attente(delai):
     env.run()
     return env.now
 ''',
+"T02": '''
+import simpy
+
+def servir_deux_clients(duree):
+    env = simpy.Environment()
+    res = simpy.Resource(env, capacity=1)
+
+    def client():
+        with res.request() as req:
+            yield req
+            yield env.timeout(duree)
+
+    env.process(client())
+    env.process(client())
+    env.run()
+    return env.now
+''',
 }
