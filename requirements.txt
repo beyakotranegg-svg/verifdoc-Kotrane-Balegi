@@ -1,1 +1,5 @@
 simpy==4.1.2
+huggingface_hub==2.7.0
+tokenizers==0.23.3
+torch==2.15.0
+transformers==5.27.1
