@@ -1,0 +1,26 @@
+[
+ {
+  "jeu": "docstrings (simpy.jsonl)",
+  "entrees": 100,
+  "caracteres": 27759,
+  "mots": 4009,
+  "tokens Qwen3-1.7B": 6381,
+  "tokens SmolLM2-360M-Instruct": 6861
+ },
+ {
+  "jeu": "guide et exemples (simpy_guide.jsonl)",
+  "entrees": 48,
+  "caracteres": 116480,
+  "mots": 16047,
+  "tokens Qwen3-1.7B": 28409,
+  "tokens SmolLM2-360M-Instruct": 30366
+ },
+ {
+  "jeu": "total",
+  "entrees": 148,
+  "caracteres": 144239,
+  "mots": 20056,
+  "tokens Qwen3-1.7B": 34790,
+  "tokens SmolLM2-360M-Instruct": 37227
+ }
+]

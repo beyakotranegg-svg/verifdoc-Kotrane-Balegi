@@ -16,17 +16,30 @@
 
 [SmolLM2-135M de Hugging Face](https://huggingface.co/HuggingFaceTB/SmolLM2-135M/tree/93efa2f097d58c2a74874c7e644dbc9b0cee75a2), modèle causal de base. Le script utilise le tokenizer de la même révision. Les poids restent dans le cache Hugging Face.
 
+## Guide utilisateur et exemples (complément du corpus)
+
+`data/corpus/simpy_guide.jsonl` (48 entrées) est produit par `scripts/completer_corpus.py` à partir de la même archive source officielle de SimPy 4.1.2 (licence MIT, empreinte SHA-256 ci-dessus), qui autorise la copie et la redistribution avec la notice de licence :
+- `docs/simpy_intro/` (introduction) et `docs/topical_guides/` (guides thématiques), découpés à leurs titres de premier niveau : une entrée par section ;
+- `docs/examples/*.rst` : une entrée par exemple ; le code (`code/*.py`) et la sortie attendue (`code/*.out`) remplacent les directives `literalinclude`.
+
+Écartés : `docs/about/` (historique, remerciements), `docs/api_reference/` (déjà couvert par les docstrings), `porting_from_simpy2.rst` (il décrit une API de SimPy 2 qui n'existe plus et risquerait de suggérer des noms obsolètes), les pages d'index et les sections de navigation « What's Next ».
+Nettoyage : rôles Sphinx (`:class:`~simpy.events.Timeout``) remplacés par le nom affiché (`Timeout`), liens remplacés par leur texte, directives de mise en page (labels, `currentmodule`, `toctree`, `code-block`) retirées.
+Chaque ligne garde le format du corpus du kit (`id`, `type` = `guide` ou `exemple`, `module` = fichier source, `signature`, `doc`) avec en plus `source` et `licence`.
+Les scripts des lots 2 et 4 déjà mesurés lisent seulement `simpy.jsonl` ; leurs chiffres ne changent donc pas.
+
 ## Taille du corpus
 
-Mesurée par `scripts/tokenisation.py` sur les 100 entrées de `data/corpus/simpy.jsonl` (docstrings non vides, encodées séparément, sans jetons spéciaux). Les chiffres sont dans `resultats/tokenisation.jsonl` (lignes `type: documentation`).
+Mesurée par `scripts/tokenisation.py` (docstrings) et `python scripts/completer_corpus.py --taille` (tout le corpus), entrées non vides encodées séparément, sans jetons spéciaux. Chiffres dans `resultats/tokenisation.jsonl` et `resultats/taille_corpus.json`.
 
-| Mesure | Valeur |
-|---|---:|
-| Entrées | 100 |
-| Caractères (espaces et sauts de ligne compris) | 27 759 |
-| Mots (blocs séparés par des blancs) | 4 009 |
-| Tokens Qwen3-1.7B | 6 381 |
-| Tokens SmolLM2-360M-Instruct | 6 861 |
+Symboles documentés dans `simpy.jsonl` : 100 (38 classes, 32 méthodes, 16 propriétés, 11 modules, 3 fonctions).
+
+| Mesure | Docstrings (`simpy.jsonl`) | Guide et exemples (`simpy_guide.jsonl`) | Total |
+|---|---:|---:|---:|
+| Entrées | 100 | 48 | 148 |
+| Caractères (espaces et sauts de ligne compris) | 27 759 | 116 480 | 144 239 |
+| Mots (blocs séparés par des blancs) | 4 009 | 16 047 | 20 056 |
+| Tokens Qwen3-1.7B | 6 381 | 28 409 | 34 790 |
+| Tokens SmolLM2-360M-Instruct | 6 861 | 30 366 | 37 227 |
 
 ## Données LoRA
 
