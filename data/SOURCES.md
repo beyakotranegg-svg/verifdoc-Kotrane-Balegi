@@ -15,3 +15,23 @@
 ## Modèle de perplexité
 
 [SmolLM2-135M de Hugging Face](https://huggingface.co/HuggingFaceTB/SmolLM2-135M/tree/93efa2f097d58c2a74874c7e644dbc9b0cee75a2), modèle causal de base. Le script utilise le tokenizer de la même révision. Les poids restent dans le cache Hugging Face.
+
+## Taille du corpus
+
+Mesurée par `scripts/tokenisation.py` sur les 100 entrées de `data/corpus/simpy.jsonl` (docstrings non vides, encodées séparément, sans jetons spéciaux). Les chiffres sont dans `resultats/tokenisation.jsonl` (lignes `type: documentation`).
+
+| Mesure | Valeur |
+|---|---:|
+| Entrées | 100 |
+| Caractères (espaces et sauts de ligne compris) | 27 759 |
+| Mots (blocs séparés par des blancs) | 4 009 |
+| Tokens Qwen3-1.7B | 6 381 |
+| Tokens SmolLM2-360M-Instruct | 6 861 |
+
+## Données LoRA
+
+`data/lora/train.jsonl` (261 exemples) et `data/lora/test.jsonl` (30 exemples) sont produits par `scripts/generer_lora.py` (graine 42), au format `messages`. Les faits viennent uniquement du corpus ci-dessus et de l'introspection de SimPy 4.1.2 installé :
+- rôle (première phrase de la docstring), signature, valeur par défaut et nature (méthode ou propriété) de chaque symbole documenté ;
+- refus pour 32 noms plausibles dont l'absence est vérifiée par `getattr` ;
+- 18 exemples de code écrits à la main, exécutés par le script, dont la sortie est comparée à la sortie attendue.
+Le jeu de test est stratifié (6 `inexistant`, 6 `code` sur 3 tâches entièrement retenues hors entraînement) et ne partage aucun exemple avec l'entraînement. Le champ `relu` passe à `true` (avec `relu_par`) quand un membre a relu l'exemple à la main.
