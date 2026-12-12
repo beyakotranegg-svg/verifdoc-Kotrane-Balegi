@@ -1,0 +1,20 @@
+{"id":"VF01","classe":"Environment","vrai":"run","faux":"launch","contexte":"import simpy\nenv = simpy.Environment()\n# Exécuter la simulation\nenv"}
+{"id":"VF02","classe":"Environment","vrai":"step","faux":"advance","contexte":"import simpy\nenv = simpy.Environment()\n# Traiter le prochain événement\nenv"}
+{"id":"VF03","classe":"Environment","vrai":"peek","faux":"lookahead","contexte":"import simpy\nenv = simpy.Environment()\n# Consulter la date du prochain événement\nenv"}
+{"id":"VF04","classe":"Environment","vrai":"timeout","faux":"wait_for","contexte":"import simpy\nenv = simpy.Environment()\n# Créer une attente de cinq unités de temps\nenv"}
+{"id":"VF05","classe":"Environment","vrai":"process","faux":"start_process","contexte":"import simpy\nenv = simpy.Environment()\n# Lancer un générateur comme processus\nenv"}
+{"id":"VF06","classe":"Environment","vrai":"event","faux":"new_event","contexte":"import simpy\nenv = simpy.Environment()\n# Créer un événement en attente\nenv"}
+{"id":"VF07","classe":"Environment","vrai":"schedule","faux":"enqueue","contexte":"import simpy\nenv = simpy.Environment()\n# Planifier un événement\nenv"}
+{"id":"VF08","classe":"Environment","vrai":"all_of","faux":"wait_all","contexte":"import simpy\nenv = simpy.Environment()\n# Attendre la réussite de tous les événements\nenv"}
+{"id":"VF09","classe":"Environment","vrai":"any_of","faux":"wait_any","contexte":"import simpy\nenv = simpy.Environment()\n# Attendre la réussite du premier événement\nenv"}
+{"id":"VF10","classe":"Event","vrai":"succeed","faux":"resolve","contexte":"import simpy\nenv = simpy.Environment()\nevt = env.event()\n# Marquer cet événement comme réussi\nevt"}
+{"id":"VF11","classe":"Event","vrai":"fail","faux":"reject","contexte":"import simpy\nenv = simpy.Environment()\nevt = env.event()\n# Signaler un échec avec une exception\nevt"}
+{"id":"VF12","classe":"Event","vrai":"trigger","faux":"fire","contexte":"import simpy\nenv = simpy.Environment()\nevt = env.event()\n# Reprendre le résultat d’un autre événement\nevt"}
+{"id":"VF13","classe":"Container","vrai":"put","faux":"fill","contexte":"import simpy\nenv = simpy.Environment()\nbac = simpy.Container(env, init=10)\n# Ajouter une quantité de matière\nbac"}
+{"id":"VF14","classe":"Container","vrai":"get","faux":"take","contexte":"import simpy\nenv = simpy.Environment()\nbac = simpy.Container(env, init=10)\n# Retirer une quantité de matière\nbac"}
+{"id":"VF15","classe":"Store","vrai":"put","faux":"append","contexte":"import simpy\nenv = simpy.Environment()\nfile = simpy.Store(env)\n# Déposer un objet dans la file\nfile"}
+{"id":"VF16","classe":"Store","vrai":"get","faux":"pop","contexte":"import simpy\nenv = simpy.Environment()\nfile = simpy.Store(env)\n# Retirer le premier objet de la file\nfile"}
+{"id":"VF17","classe":"Resource","vrai":"request","faux":"acquire","contexte":"import simpy\nenv = simpy.Environment()\nres = simpy.Resource(env, capacity=1)\n# Demander une place sur la ressource\nres"}
+{"id":"VF18","classe":"Resource","vrai":"release","faux":"unlock","contexte":"import simpy\nenv = simpy.Environment()\nres = simpy.Resource(env, capacity=1)\n# Libérer une place sur la ressource\nres"}
+{"id":"VF19","classe":"Process","vrai":"interrupt","faux":"cancel","contexte":"import simpy\nenv = simpy.Environment()\ndef travail(env):\n    yield env.timeout(10)\nproc = env.process(travail(env))\n# Interrompre le processus en cours\nproc"}
+{"id":"VF20","classe":"RealtimeEnvironment","vrai":"sync","faux":"synchronize","contexte":"import simpy\nenv = simpy.RealtimeEnvironment()\n# Synchroniser les horloges réelle et simulée\nenv"}
