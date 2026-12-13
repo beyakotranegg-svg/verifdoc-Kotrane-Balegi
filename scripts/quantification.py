@@ -1,10 +1,12 @@
-"""Lot 3.2 : débit, latence et mémoire de deux quantifications du même modèle (Ollama, CPU).
+"""Lot 3.2 : débit, latence et mémoire de deux quantifications du même modèle (Ollama, GPU par défaut).
 
 À lancer SEUL sur la machine (aucune autre génération en cours), sinon débit et latence sont faussés.
 Le pass@1 se lit dans resultats/decodage.jsonl (configs llm_seul_T0.0 et q8_0_T0.0).
 
-    python scripts/quantification.py
+    python scripts/quantification.py          # GPU (RTX 3050 Laptop, 4 Go de VRAM)
+    python scripts/quantification.py --cpu    # CPU seul
 """
+import argparse
 import json
 import platform
 import statistics
@@ -46,6 +48,12 @@ def decharger_tout():
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cpu", action="store_true", help="num_gpu: 0")
+    a = ap.parse_args()
+    a.gpu = not a.cpu
+    options_materiel = {} if a.gpu else {"num_gpu": 0}
+    sortie = ROOT / "resultats/quantification.jsonl"
     taches = [json.loads(l) for l in (ROOT / "data/taches.jsonl").read_text("utf-8").splitlines() if l.strip()]
     invites = [t["enonce"] for t in taches[:5]]
     version = ollama("/api/version")["version"]
@@ -62,7 +70,7 @@ def main():
                 t0 = time.perf_counter()
                 r = ollama("/api/generate", {
                     "model": modele, "prompt": invite, "stream": False, "think": False, "keep_alive": "10m",
-                    "options": {"temperature": 0, "seed": 1, "num_predict": 200, "num_ctx": 4096, "num_gpu": 0}})
+                    "options": {"temperature": 0, "seed": 1, "num_predict": 200, "num_ctx": 4096, **options_materiel}})
                 lat = time.perf_counter() - t0
                 m = {"modele": modele, "repetition": rep, "invite": i, "latence_s": round(lat, 3),
                      "chargement_s": round(r.get("load_duration", 0) / 1e9, 3),
@@ -76,7 +84,7 @@ def main():
         rss_charge = rss_ollama()
         chaudes = [m for m in mesures if not (m["repetition"] == 0 and m["invite"] == 0)]
         resume = {
-            "type": "resume", "modele": modele, "quantification": show["details"]["quantization_level"],
+            "type": "resume", "modele": modele, "materiel": "GPU" if a.gpu else "CPU", "quantification": show["details"]["quantization_level"],
             "ollama": version, "processeur": platform.processor(), "parametres": n_params,
             "taille_fichier_octets": taille_fichier, "memoire_ollama_ps_octets": ps["size"],
             "memoire_vram_octets": ps.get("size_vram", 0), "rss_ollama_delta_octets": rss_charge - rss_avant,
@@ -89,7 +97,7 @@ def main():
         print(json.dumps(resume, indent=2), flush=True)
         lignes += [dict(type="mesure", **m) for m in mesures] + [resume]
     decharger_tout()
-    (ROOT / "resultats/quantification.jsonl").write_text(
+    sortie.write_text(
         "".join(json.dumps(l, ensure_ascii=False) + "\n" for l in lignes), "utf-8")
 
 

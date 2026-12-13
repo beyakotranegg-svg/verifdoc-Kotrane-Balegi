@@ -49,6 +49,9 @@ class LoRALinear(nn.Module):
         return self.base(x) + (self.dropout(x) @ self.A.T @ self.B.T) * self.echelle
 
 
+DEVICE = "cpu"
+
+
 def ajouter_lora(model, r, alpha, dropout):
     for p in model.parameters():
         p.requires_grad_(False)
@@ -102,7 +105,7 @@ def lots(exemples, taille, pad, melanger, rng):
             ids[k, :len(x)] = torch.tensor(x)
             lab[k, :len(y)] = torch.tensor(y)
             att[k, :len(x)] = 1
-        yield ids, lab, att
+        yield ids.to(DEVICE), lab.to(DEVICE), att.to(DEVICE)
 
 
 @torch.no_grad()
@@ -125,7 +128,7 @@ def generer(model, tok, exemples, config, max_tokens):
     lignes = []
     for i, e in enumerate(exemples):
         invite = tok.apply_chat_template(e["messages"][:-1], add_generation_prompt=True, return_tensors="pt",
-                                         return_dict=True)
+                                         return_dict=True).to(DEVICE)
         t0 = time.perf_counter()
         out = model.generate(**invite, max_new_tokens=max_tokens, do_sample=False,
                              pad_token_id=tok.pad_token_id or tok.eos_token_id)
@@ -152,6 +155,7 @@ def main():
     ap.add_argument("--n-test", type=int, default=None)
     ap.add_argument("--max-tokens", type=int, default=384)
     ap.add_argument("--graine", type=int, default=42)
+    ap.add_argument("--cpu", action="store_true", help="forcer le CPU")
     ap.add_argument("--sortie-format", default=str(ROOT / "resultats/format.jsonl"))
     ap.add_argument("--sortie-pertes", default=str(ROOT / "resultats/lora_pertes.jsonl"))
     ap.add_argument("--sortie-info", default=str(ROOT / "resultats/lora_info.json"))
@@ -162,7 +166,10 @@ def main():
     rng = random.Random(a.graine)
     dossier = snapshot_download(MODEL, revision=REV, allow_patterns=["*.json", "model.safetensors", "*.txt"])
     tok = AutoTokenizer.from_pretrained(dossier)
-    model = AutoModelForCausalLM.from_pretrained(dossier, dtype=torch.float32).to("cpu")  # CPU uniquement
+    global DEVICE
+    DEVICE = "cpu" if a.cpu or not torch.cuda.is_available() else "cuda"
+    print("device :", DEVICE, torch.cuda.get_device_name(0) if DEVICE == "cuda" else "", flush=True)
+    model = AutoModelForCausalLM.from_pretrained(dossier, dtype=torch.float32).to(DEVICE)
     pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
     total_base = sum(p.numel() for p in model.parameters())
 
@@ -181,6 +188,7 @@ def main():
 
     # 2) LoRA
     adaptees = ajouter_lora(model, a.r, a.alpha, a.dropout)
+    model.to(DEVICE)  # les matrices A et B sont créées sur CPU
     entrainables = sum(p.numel() for p in model.parameters() if p.requires_grad)
     main_ = calcul_main(model.config, a.r)
     print(f"{len(adaptees)} matrices adaptées ; paramètres entraînables : code {entrainables:,} / "
@@ -231,7 +239,8 @@ def main():
     Path(a.sortie_format).write_text("".join(json.dumps(l, ensure_ascii=False) + "\n" for l in format_lignes), "utf-8")
     Path(a.sortie_pertes).write_text("".join(json.dumps(l) + "\n" for l in pertes), "utf-8")
     info = {
-        "modele": MODEL, "revision": REV, "materiel": platform.processor() or platform.machine(), "device": "cpu",
+        "modele": MODEL, "revision": REV, "materiel": torch.cuda.get_device_name(0) if DEVICE == "cuda" else (platform.processor() or platform.machine()),
+        "device": DEVICE,
         "torch": torch.__version__, "hyperparametres": {k: v for k, v in vars(a).items() if not k.startswith("sortie")},
         "matrices_adaptees": CIBLES, "nb_matrices": len(adaptees),
         "parametres_base": total_base, "parametres_entrainables_code": entrainables,

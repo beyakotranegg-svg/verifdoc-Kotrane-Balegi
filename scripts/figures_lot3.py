@@ -99,7 +99,7 @@ def quantification(dec):
     p1 = {"Q4_K_M": stats.get("llm_seul_T0.0", {}).get("pass1"), "Q8_0": stats.get("q8_0_T0.0", {}).get("pass1")}
     if not res:
         return
-    print("\n## Quantification (CPU, Ollama)\n")
+    print(f"\n## Quantification ({res[0].get('materiel', 'CPU')}, Ollama)\n")
     lignes = []
     for r in res:
         go = 1e9

@@ -1,0 +1,355 @@
+{"config": "llm_seul_T0.0", "tid": "T01", "essai": 0, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x1d24bc0cec0>"}
+{"config": "llm_seul_T0.0", "tid": "T01", "essai": 1, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x251cce9cec0>"}
+{"config": "llm_seul_T0.0", "tid": "T01", "essai": 2, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x1f5575bcec0>"}
+{"config": "llm_seul_T0.0", "tid": "T01", "essai": 3, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x2a978abcec0>"}
+{"config": "llm_seul_T0.0", "tid": "T01", "essai": 4, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x222c3fccec0>"}
+{"config": "llm_seul_T0.0", "tid": "T02", "essai": 0, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.0", "tid": "T02", "essai": 1, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.0", "tid": "T02", "essai": 2, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.0", "tid": "T02", "essai": 3, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.0", "tid": "T02", "essai": 4, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.0", "tid": "T03", "essai": 0, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T03", "essai": 1, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T03", "essai": 2, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T03", "essai": 3, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T03", "essai": 4, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T04", "essai": 0, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.0", "tid": "T04", "essai": 1, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.0", "tid": "T04", "essai": 2, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.0", "tid": "T04", "essai": 3, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.0", "tid": "T04", "essai": 4, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.0", "tid": "T05", "essai": 0, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.0", "tid": "T05", "essai": 1, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.0", "tid": "T05", "essai": 2, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.0", "tid": "T05", "essai": 3, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.0", "tid": "T05", "essai": 4, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.0", "tid": "T06", "essai": 0, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T06", "essai": 1, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T06", "essai": 2, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T06", "essai": 3, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T06", "essai": 4, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.0", "tid": "T07", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T07", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T07", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T07", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T07", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T08", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T0.0", "tid": "T08", "essai": 1, "categorie": "SyntaxError", "message": "SyntaxError: invalid syntax"}
+{"config": "llm_seul_T0.0", "tid": "T08", "essai": 2, "categorie": "SyntaxError", "message": "SyntaxError: invalid syntax"}
+{"config": "llm_seul_T0.0", "tid": "T08", "essai": 3, "categorie": "SyntaxError", "message": "SyntaxError: invalid syntax"}
+{"config": "llm_seul_T0.0", "tid": "T08", "essai": 4, "categorie": "SyntaxError", "message": "SyntaxError: invalid syntax"}
+{"config": "llm_seul_T0.0", "tid": "T09", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.0", "tid": "T09", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.0", "tid": "T09", "essai": 2, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.0", "tid": "T09", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.0", "tid": "T09", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.0", "tid": "T10", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T10", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T10", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T10", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T10", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.0", "tid": "T11", "essai": 0, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.0", "tid": "T11", "essai": 1, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.0", "tid": "T11", "essai": 2, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.0", "tid": "T11", "essai": 3, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.0", "tid": "T11", "essai": 4, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.0", "tid": "T12", "essai": 0, "categorie": "SyntaxError", "message": "SyntaxError: '(' was never closed"}
+{"config": "llm_seul_T0.0", "tid": "T12", "essai": 1, "categorie": "AttributeError", "message": "AttributeError: module 'simpy.resources' has no attribute 'Resource'. Did you mean: 'resource'?"}
+{"config": "llm_seul_T0.0", "tid": "T12", "essai": 2, "categorie": "AttributeError", "message": "AttributeError: module 'simpy.resources' has no attribute 'Resource'. Did you mean: 'resource'?"}
+{"config": "llm_seul_T0.0", "tid": "T12", "essai": 3, "categorie": "AttributeError", "message": "AttributeError: module 'simpy.resources' has no attribute 'Resource'. Did you mean: 'resource'?"}
+{"config": "llm_seul_T0.0", "tid": "T12", "essai": 4, "categorie": "AttributeError", "message": "AttributeError: module 'simpy.resources' has no attribute 'Resource'. Did you mean: 'resource'?"}
+{"config": "llm_seul_T0.0", "tid": "T13", "essai": 0, "categorie": "NameError", "message": "NameError: name 'capite' is not defined. Did you mean: 'capacite'?"}
+{"config": "llm_seul_T0.0", "tid": "T13", "essai": 1, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.0", "tid": "T13", "essai": 2, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.0", "tid": "T13", "essai": 3, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.0", "tid": "T13", "essai": 4, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.0", "tid": "T14", "essai": 0, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.0", "tid": "T14", "essai": 1, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.0", "tid": "T14", "essai": 2, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.0", "tid": "T14", "essai": 3, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.0", "tid": "T14", "essai": 4, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.0", "tid": "T15", "essai": 0, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.0", "tid": "T15", "essai": 1, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.0", "tid": "T15", "essai": 2, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.0", "tid": "T15", "essai": 3, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.0", "tid": "T15", "essai": 4, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.4", "tid": "T01", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.4", "tid": "T01", "essai": 1, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x2898823cec0>"}
+{"config": "llm_seul_T0.4", "tid": "T01", "essai": 2, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x1aaca3ccec0>"}
+{"config": "llm_seul_T0.4", "tid": "T01", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.4", "tid": "T01", "essai": 4, "categorie": "AssertionError", "message": "assert simuler_attente(5) == 5"}
+{"config": "llm_seul_T0.4", "tid": "T02", "essai": 0, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.4", "tid": "T02", "essai": 1, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.4", "tid": "T02", "essai": 2, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.4", "tid": "T02", "essai": 3, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.4", "tid": "T02", "essai": 4, "categorie": "TypeError", "message": "TypeError: Release.__init__() missing 1 required positional argument: 'request'"}
+{"config": "llm_seul_T0.4", "tid": "T03", "essai": 0, "categorie": "TypeError", "message": "TypeError: float() argument must be a string or a real number, not 'generator'"}
+{"config": "llm_seul_T0.4", "tid": "T03", "essai": 1, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.4", "tid": "T03", "essai": 2, "categorie": "TypeError", "message": "TypeError: float() argument must be a string or a real number, not 'generator'"}
+{"config": "llm_seul_T0.4", "tid": "T03", "essai": 3, "categorie": "RecursionError", "message": "RecursionError: maximum recursion depth exceeded"}
+{"config": "llm_seul_T0.4", "tid": "T03", "essai": 4, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.4", "tid": "T04", "essai": 0, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.4", "tid": "T04", "essai": 1, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.4", "tid": "T04", "essai": 3, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.4", "tid": "T04", "essai": 4, "categorie": "IndentationError", "message": "IndentationError: expected an indented block after function definition on line 4"}
+{"config": "llm_seul_T0.4", "tid": "T05", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.4", "tid": "T05", "essai": 1, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.4", "tid": "T05", "essai": 2, "categorie": "TypeError", "message": "TypeError: Event.__init__() takes 2 positional arguments but 3 were given"}
+{"config": "llm_seul_T0.4", "tid": "T05", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.4", "tid": "T05", "essai": 4, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.4", "tid": "T06", "essai": 2, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.4", "tid": "T06", "essai": 3, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.4", "tid": "T06", "essai": 4, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.4", "tid": "T07", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T07", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T07", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T07", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T07", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T08", "essai": 0, "categorie": "UnboundLocalError", "message": "UnboundLocalError: cannot access local variable 'resources' where it is not associated with a value"}
+{"config": "llm_seul_T0.4", "tid": "T08", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T0.4", "tid": "T08", "essai": 2, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T0.4", "tid": "T08", "essai": 3, "categorie": "UnboundLocalError", "message": "UnboundLocalError: cannot access local variable 'resources' where it is not associated with a value"}
+{"config": "llm_seul_T0.4", "tid": "T08", "essai": 4, "categorie": "SyntaxError", "message": "SyntaxError: invalid syntax"}
+{"config": "llm_seul_T0.4", "tid": "T09", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.4", "tid": "T09", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.4", "tid": "T09", "essai": 2, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.4", "tid": "T09", "essai": 3, "categorie": "SyntaxError", "message": "SyntaxError: closing parenthesis ']' does not match opening parenthesis '('"}
+{"config": "llm_seul_T0.4", "tid": "T09", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.4", "tid": "T10", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T10", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T10", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T10", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T10", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T11", "essai": 0, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.4", "tid": "T11", "essai": 1, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.4", "tid": "T11", "essai": 2, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "llm_seul_T0.4", "tid": "T11", "essai": 3, "categorie": "NameError", "message": "NameError: name 'result' is not defined"}
+{"config": "llm_seul_T0.4", "tid": "T11", "essai": 4, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "llm_seul_T0.4", "tid": "T12", "essai": 0, "categorie": "SyntaxError", "message": "SyntaxError: '(' was never closed"}
+{"config": "llm_seul_T0.4", "tid": "T12", "essai": 1, "categorie": "AttributeError", "message": "AttributeError: module 'simpy.resources' has no attribute 'Resource'. Did you mean: 'resource'?"}
+{"config": "llm_seul_T0.4", "tid": "T12", "essai": 2, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.4", "tid": "T12", "essai": 3, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T0.4", "tid": "T12", "essai": 4, "categorie": "NameError", "message": "NameError: name 'env' is not defined"}
+{"config": "llm_seul_T0.4", "tid": "T13", "essai": 0, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.4", "tid": "T13", "essai": 1, "categorie": "TypeError", "message": "TypeError: Resource.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T13", "essai": 2, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.4", "tid": "T13", "essai": 3, "categorie": "TypeError", "message": "TypeError: Resource.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T13", "essai": 4, "categorie": "TypeError", "message": "TypeError: Resource.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T14", "essai": 0, "categorie": "TypeError", "message": "TypeError: PriorityResource.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.4", "tid": "T14", "essai": 1, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.4", "tid": "T14", "essai": 2, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.4", "tid": "T14", "essai": 3, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.4", "tid": "T14", "essai": 4, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.4", "tid": "T15", "essai": 0, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}
+{"config": "llm_seul_T0.4", "tid": "T15", "essai": 1, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.4", "tid": "T15", "essai": 2, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.4", "tid": "T15", "essai": 3, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}
+{"config": "llm_seul_T0.4", "tid": "T15", "essai": 4, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.8", "tid": "T01", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'Env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.8", "tid": "T01", "essai": 1, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x217368ecec0>"}
+{"config": "llm_seul_T0.8", "tid": "T01", "essai": 2, "categorie": "AssertionError", "message": "assert simuler_attente(5) == 5"}
+{"config": "llm_seul_T0.8", "tid": "T01", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'Env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.8", "tid": "T01", "essai": 4, "categorie": "AssertionError", "message": "assert simuler_attente(5) == 5"}
+{"config": "llm_seul_T0.8", "tid": "T02", "essai": 0, "categorie": "NameError", "message": "NameError: name 'client' is not defined"}
+{"config": "llm_seul_T0.8", "tid": "T02", "essai": 1, "categorie": "NameError", "message": "NameError: name 'client' is not defined"}
+{"config": "llm_seul_T0.8", "tid": "T02", "essai": 2, "categorie": "TypeError", "message": "TypeError: 'Resource' object does not support the context manager protocol"}
+{"config": "llm_seul_T0.8", "tid": "T02", "essai": 3, "categorie": "TypeError", "message": "TypeError: 'Resource' object does not support the context manager protocol"}
+{"config": "llm_seul_T0.8", "tid": "T02", "essai": 4, "categorie": "UnboundLocalError", "message": "UnboundLocalError: cannot access local variable 'env' where it is not associated with a value"}
+{"config": "llm_seul_T0.8", "tid": "T03", "essai": 0, "categorie": "TypeError", "message": "TypeError: Process.__init__() got an unexpected keyword argument 'delay'"}
+{"config": "llm_seul_T0.8", "tid": "T03", "essai": 1, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'sleep'"}
+{"config": "llm_seul_T0.8", "tid": "T03", "essai": 2, "categorie": "TypeError", "message": "TypeError: float() argument must be a string or a real number, not 'generator'"}
+{"config": "llm_seul_T0.8", "tid": "T03", "essai": 3, "categorie": "RecursionError", "message": "RecursionError: maximum recursion depth exceeded"}
+{"config": "llm_seul_T0.8", "tid": "T03", "essai": 4, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "llm_seul_T0.8", "tid": "T04", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: 'int' object has no attribute 'date'"}
+{"config": "llm_seul_T0.8", "tid": "T04", "essai": 1, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.8", "tid": "T04", "essai": 2, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'clock'"}
+{"config": "llm_seul_T0.8", "tid": "T04", "essai": 3, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T0.8", "tid": "T04", "essai": 4, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'time'"}
+{"config": "llm_seul_T0.8", "tid": "T05", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.8", "tid": "T05", "essai": 1, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T0.8", "tid": "T05", "essai": 2, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'Queue'"}
+{"config": "llm_seul_T0.8", "tid": "T05", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'env' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.8", "tid": "T05", "essai": 4, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'timeout'. Did you mean: 'Timeout'?"}
+{"config": "llm_seul_T0.8", "tid": "T06", "essai": 2, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.8", "tid": "T06", "essai": 3, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T0.8", "tid": "T07", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T07", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T07", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T07", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T07", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T08", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'wait' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.8", "tid": "T08", "essai": 1, "categorie": "SyntaxError", "message": "SyntaxError: closing parenthesis ')' does not match opening parenthesis '['"}
+{"config": "llm_seul_T0.8", "tid": "T08", "essai": 2, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T0.8", "tid": "T08", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'wait' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py)"}
+{"config": "llm_seul_T0.8", "tid": "T08", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T0.8", "tid": "T09", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.8", "tid": "T09", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.8", "tid": "T09", "essai": 2, "categorie": "SyntaxError", "message": "SyntaxError: '(' was never closed"}
+{"config": "llm_seul_T0.8", "tid": "T09", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.8", "tid": "T09", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T0.8", "tid": "T10", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T10", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T10", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T10", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T10", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T11", "essai": 0, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.8", "tid": "T11", "essai": 1, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "llm_seul_T0.8", "tid": "T11", "essai": 2, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.8", "tid": "T11", "essai": 3, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T0.8", "tid": "T11", "essai": 4, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "llm_seul_T0.8", "tid": "T12", "essai": 0, "categorie": "TypeError", "message": "TypeError: Container.__init__() got an unexpected keyword argument 'initial_stock'"}
+{"config": "llm_seul_T0.8", "tid": "T12", "essai": 1, "categorie": "AttributeError", "message": "AttributeError: module 'simpy.resources' has no attribute 'Resource'. Did you mean: 'resource'?"}
+{"config": "llm_seul_T0.8", "tid": "T12", "essai": 2, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T0.8", "tid": "T12", "essai": 3, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T0.8", "tid": "T12", "essai": 4, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T0.8", "tid": "T13", "essai": 0, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.8", "tid": "T13", "essai": 1, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'simtime'"}
+{"config": "llm_seul_T0.8", "tid": "T13", "essai": 2, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'now'"}
+{"config": "llm_seul_T0.8", "tid": "T13", "essai": 3, "categorie": "NameError", "message": "NameError: name 'arrive' is not defined"}
+{"config": "llm_seul_T0.8", "tid": "T13", "essai": 4, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T0.8", "tid": "T14", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'now'"}
+{"config": "llm_seul_T0.8", "tid": "T14", "essai": 1, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T0.8", "tid": "T14", "essai": 2, "categorie": "ModuleNotFoundError", "message": "ModuleNotFoundError: No module named 'simpy.resource'"}
+{"config": "llm_seul_T0.8", "tid": "T14", "essai": 3, "categorie": "TypeError", "message": "TypeError: Resource.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T0.8", "tid": "T14", "essai": 4, "categorie": "TypeError", "message": "TypeError: 'Resource' object does not support the context manager protocol"}
+{"config": "llm_seul_T0.8", "tid": "T15", "essai": 0, "categorie": "AssertionError", "message": "assert fin_reparation(10, 3, 2) == 12"}
+{"config": "llm_seul_T0.8", "tid": "T15", "essai": 1, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.8", "tid": "T15", "essai": 2, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T0.8", "tid": "T15", "essai": 3, "categorie": "AssertionError", "message": "assert fin_reparation(10, 3, 2) == 12"}
+{"config": "llm_seul_T0.8", "tid": "T15", "essai": 4, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T1.2", "tid": "T01", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'timeout' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'Timeout'?"}
+{"config": "llm_seul_T1.2", "tid": "T01", "essai": 1, "categorie": "RuntimeError", "message": "RuntimeError: No scheduled events left but \"until\" event was not triggered: <Process(process) object at 0x1a87e14cec0>"}
+{"config": "llm_seul_T1.2", "tid": "T01", "essai": 2, "categorie": "AssertionError", "message": "assert simuler_attente(5) == 5"}
+{"config": "llm_seul_T1.2", "tid": "T01", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'timeout' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'Timeout'?"}
+{"config": "llm_seul_T1.2", "tid": "T01", "essai": 4, "categorie": "AssertionError", "message": "assert simuler_attente(5) == 5"}
+{"config": "llm_seul_T1.2", "tid": "T02", "essai": 0, "categorie": "ModuleNotFoundError", "message": "ModuleNotFoundError: No module named 'simpy.resource'"}
+{"config": "llm_seul_T1.2", "tid": "T02", "essai": 1, "categorie": "NameError", "message": "NameError: name 'client_request' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T02", "essai": 2, "categorie": "TypeError", "message": "TypeError: 'Resource' object does not support the context manager protocol"}
+{"config": "llm_seul_T1.2", "tid": "T02", "essai": 3, "categorie": "NameError", "message": "NameError: name 'client' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T02", "essai": 4, "categorie": "NameError", "message": "NameError: name 'resource' is not defined. Did you mean: 'Resource'? Or did you forget to import 'resource'?"}
+{"config": "llm_seul_T1.2", "tid": "T03", "essai": 0, "categorie": "TypeError", "message": "TypeError: Process.__init__() got an unexpected keyword argument 'delay'"}
+{"config": "llm_seul_T1.2", "tid": "T03", "essai": 1, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'sleep'"}
+{"config": "llm_seul_T1.2", "tid": "T03", "essai": 2, "categorie": "NameError", "message": "NameError: name 'wait_for_delay' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T03", "essai": 3, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T03", "essai": 4, "categorie": "NameError", "message": "NameError: name 'env' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T04", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: 'int' object has no attribute 'peek'"}
+{"config": "llm_seul_T1.2", "tid": "T04", "essai": 1, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "llm_seul_T1.2", "tid": "T04", "essai": 2, "categorie": "AttributeError", "message": "AttributeError: 'list' object has no attribute 'peek'"}
+{"config": "llm_seul_T1.2", "tid": "T04", "essai": 3, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'simpy'"}
+{"config": "llm_seul_T1.2", "tid": "T04", "essai": 4, "categorie": "TypeError", "message": "TypeError: 'list' object is not an iterator"}
+{"config": "llm_seul_T1.2", "tid": "T05", "essai": 0, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T1.2", "tid": "T05", "essai": 1, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T1.2", "tid": "T05", "essai": 2, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T1.2", "tid": "T05", "essai": 3, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T1.2", "tid": "T05", "essai": 4, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "llm_seul_T1.2", "tid": "T06", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'simpy'"}
+{"config": "llm_seul_T1.2", "tid": "T06", "essai": 2, "categorie": "AssertionError", "message": "assert stock_restant(10, 4) == 6"}
+{"config": "llm_seul_T1.2", "tid": "T07", "essai": 0, "categorie": "AssertionError", "message": "assert premier_objet(['b', 'a']) == 'b'"}
+{"config": "llm_seul_T1.2", "tid": "T07", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T07", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T07", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T07", "essai": 4, "categorie": "NameError", "message": "NameError: name 'objetos' is not defined. Did you mean: 'objets'?"}
+{"config": "llm_seul_T1.2", "tid": "T08", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'resource' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'Resource'?"}
+{"config": "llm_seul_T1.2", "tid": "T08", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T1.2", "tid": "T08", "essai": 2, "categorie": "NameError", "message": "NameError: name 'nombre_attentes' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T08", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'resource' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'Resource'?"}
+{"config": "llm_seul_T1.2", "tid": "T08", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "llm_seul_T1.2", "tid": "T09", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'wait'"}
+{"config": "llm_seul_T1.2", "tid": "T09", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T1.2", "tid": "T09", "essai": 2, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'schedule_now'"}
+{"config": "llm_seul_T1.2", "tid": "T09", "essai": 3, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'resource'. Did you mean: 'Resource'?"}
+{"config": "llm_seul_T1.2", "tid": "T09", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'any_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AnyOf'?"}
+{"config": "llm_seul_T1.2", "tid": "T10", "essai": 0, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T10", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T10", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T10", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T10", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "llm_seul_T1.2", "tid": "T11", "essai": 0, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "llm_seul_T1.2", "tid": "T11", "essai": 1, "categorie": "Timeout", "message": "délai dépassé"}
+{"config": "llm_seul_T1.2", "tid": "T11", "essai": 2, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "llm_seul_T1.2", "tid": "T11", "essai": 3, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T11", "essai": 4, "categorie": "NameError", "message": "NameError: name 'python' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T12", "essai": 0, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T1.2", "tid": "T12", "essai": 1, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T1.2", "tid": "T12", "essai": 2, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "llm_seul_T1.2", "tid": "T12", "essai": 3, "categorie": "TypeError", "message": "TypeError: Container.__init__() got an unexpected keyword argument 'initial_stock'"}
+{"config": "llm_seul_T1.2", "tid": "T12", "essai": 4, "categorie": "NameError", "message": "NameError: name 'env' is not defined"}
+{"config": "llm_seul_T1.2", "tid": "T13", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'Resource' from 'simpy.resources' (<depot>\\.venv\\Lib\\site-packages\\simpy\\resources\\__init__.py). Did you mean: 'resources'?"}
+{"config": "llm_seul_T1.2", "tid": "T13", "essai": 1, "categorie": "IndentationError", "message": "IndentationError: expected an indented block after 'if' statement on line 16"}
+{"config": "llm_seul_T1.2", "tid": "T13", "essai": 2, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T1.2", "tid": "T13", "essai": 3, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T1.2", "tid": "T13", "essai": 4, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "llm_seul_T1.2", "tid": "T14", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'PriorityResource' from 'simpy.resources' (<depot>\\.venv\\Lib\\site-packages\\simpy\\resources\\__init__.py). Did you mean: 'PriorityStore'?"}
+{"config": "llm_seul_T1.2", "tid": "T14", "essai": 1, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T1.2", "tid": "T14", "essai": 2, "categorie": "ModuleNotFoundError", "message": "ModuleNotFoundError: No module named 'simpy.resource'"}
+{"config": "llm_seul_T1.2", "tid": "T14", "essai": 3, "categorie": "ModuleNotFoundError", "message": "ModuleNotFoundError: No module named 'simpy.resource'"}
+{"config": "llm_seul_T1.2", "tid": "T14", "essai": 4, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "llm_seul_T1.2", "tid": "T15", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: module 'simpy' has no attribute 'PriorityQueue'. Did you mean: 'PriorityItem'?"}
+{"config": "llm_seul_T1.2", "tid": "T15", "essai": 1, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T1.2", "tid": "T15", "essai": 2, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "llm_seul_T1.2", "tid": "T15", "essai": 3, "categorie": "AttributeError", "message": "AttributeError: 'Environment' object has no attribute 'sleep'. Did you mean: 'step'?"}
+{"config": "llm_seul_T1.2", "tid": "T15", "essai": 4, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 2 required positional arguments: 'pause' and 'resource'"}
+{"config": "q8_0_T0.0", "tid": "T02", "essai": 0, "categorie": "AssertionError", "message": "assert servir_deux_clients(3) == 6"}
+{"config": "q8_0_T0.0", "tid": "T02", "essai": 1, "categorie": "AssertionError", "message": "assert servir_deux_clients(3) == 6"}
+{"config": "q8_0_T0.0", "tid": "T02", "essai": 2, "categorie": "AssertionError", "message": "assert servir_deux_clients(3) == 6"}
+{"config": "q8_0_T0.0", "tid": "T02", "essai": 3, "categorie": "AssertionError", "message": "assert servir_deux_clients(3) == 6"}
+{"config": "q8_0_T0.0", "tid": "T02", "essai": 4, "categorie": "AssertionError", "message": "assert servir_deux_clients(3) == 6"}
+{"config": "q8_0_T0.0", "tid": "T03", "essai": 1, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "q8_0_T0.0", "tid": "T03", "essai": 2, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "q8_0_T0.0", "tid": "T03", "essai": 3, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "q8_0_T0.0", "tid": "T03", "essai": 4, "categorie": "AssertionError", "message": "assert chaine([2, 3, 1]) == 6"}
+{"config": "q8_0_T0.0", "tid": "T04", "essai": 0, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "q8_0_T0.0", "tid": "T04", "essai": 1, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "q8_0_T0.0", "tid": "T04", "essai": 2, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "q8_0_T0.0", "tid": "T04", "essai": 3, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "q8_0_T0.0", "tid": "T04", "essai": 4, "categorie": "AssertionError", "message": "assert prochaine_date([5, 2, 8]) == 2"}
+{"config": "q8_0_T0.0", "tid": "T05", "essai": 0, "categorie": "NameError", "message": "NameError: name 'env' is not defined"}
+{"config": "q8_0_T0.0", "tid": "T05", "essai": 1, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "q8_0_T0.0", "tid": "T05", "essai": 2, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "q8_0_T0.0", "tid": "T05", "essai": 3, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "q8_0_T0.0", "tid": "T05", "essai": 4, "categorie": "AssertionError", "message": "assert livrer('colis', 3) == 'colis'"}
+{"config": "q8_0_T0.0", "tid": "T07", "essai": 0, "categorie": "AssertionError", "message": "assert premier_objet(['b', 'a']) == 'b'"}
+{"config": "q8_0_T0.0", "tid": "T07", "essai": 1, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "q8_0_T0.0", "tid": "T07", "essai": 2, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "q8_0_T0.0", "tid": "T07", "essai": 3, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "q8_0_T0.0", "tid": "T07", "essai": 4, "categorie": "TypeError", "message": "TypeError: Store.__init__() missing 1 required positional argument: 'env'"}
+{"config": "q8_0_T0.0", "tid": "T08", "essai": 0, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "q8_0_T0.0", "tid": "T08", "essai": 1, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "q8_0_T0.0", "tid": "T08", "essai": 2, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "q8_0_T0.0", "tid": "T08", "essai": 3, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "q8_0_T0.0", "tid": "T08", "essai": 4, "categorie": "ImportError", "message": "ImportError: cannot import name 'all_of' from 'simpy' (<depot>\\.venv\\Lib\\site-packages\\simpy\\__init__.py). Did you mean: 'AllOf'?"}
+{"config": "q8_0_T0.0", "tid": "T09", "essai": 0, "categorie": "SyntaxError", "message": "SyntaxError: '[' was never closed"}
+{"config": "q8_0_T0.0", "tid": "T09", "essai": 1, "categorie": "SyntaxError", "message": "SyntaxError: '[' was never closed"}
+{"config": "q8_0_T0.0", "tid": "T09", "essai": 2, "categorie": "SyntaxError", "message": "SyntaxError: '[' was never closed"}
+{"config": "q8_0_T0.0", "tid": "T09", "essai": 3, "categorie": "SyntaxError", "message": "SyntaxError: '[' was never closed"}
+{"config": "q8_0_T0.0", "tid": "T09", "essai": 4, "categorie": "SyntaxError", "message": "SyntaxError: '[' was never closed"}
+{"config": "q8_0_T0.0", "tid": "T10", "essai": 0, "categorie": "AssertionError", "message": "assert ordre_prioritaire([3, 1, 2]) == [1, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T10", "essai": 1, "categorie": "AssertionError", "message": "assert ordre_prioritaire([3, 1, 2]) == [1, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T10", "essai": 2, "categorie": "AssertionError", "message": "assert ordre_prioritaire([3, 1, 2]) == [1, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T10", "essai": 3, "categorie": "AssertionError", "message": "assert ordre_prioritaire([3, 1, 2]) == [1, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T10", "essai": 4, "categorie": "AssertionError", "message": "assert ordre_prioritaire([3, 1, 2]) == [1, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T11", "essai": 0, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "q8_0_T0.0", "tid": "T11", "essai": 1, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "q8_0_T0.0", "tid": "T11", "essai": 2, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "q8_0_T0.0", "tid": "T11", "essai": 3, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "q8_0_T0.0", "tid": "T11", "essai": 4, "categorie": "AssertionError", "message": "assert choisir([8, 3], [(5, 9), (1, 4)]) == [(5, 9), (1, 4)]"}
+{"config": "q8_0_T0.0", "tid": "T12", "essai": 0, "categorie": "AttributeError", "message": "AttributeError: property 'capacity' of 'Resource' object has no setter"}
+{"config": "q8_0_T0.0", "tid": "T12", "essai": 1, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "q8_0_T0.0", "tid": "T12", "essai": 2, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "q8_0_T0.0", "tid": "T12", "essai": 3, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "q8_0_T0.0", "tid": "T12", "essai": 4, "categorie": "AssertionError", "message": "assert dates_retraits(10, 2, [5, 1], [(8, 1), (3, 3)]) == [3, 8]"}
+{"config": "q8_0_T0.0", "tid": "T13", "essai": 0, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T13", "essai": 1, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T13", "essai": 2, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T13", "essai": 3, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T13", "essai": 4, "categorie": "AssertionError", "message": "assert fins_clients([5, 2, 1], 2) == [5, 2, 3]"}
+{"config": "q8_0_T0.0", "tid": "T14", "essai": 0, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "q8_0_T0.0", "tid": "T14", "essai": 1, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "q8_0_T0.0", "tid": "T14", "essai": 2, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "q8_0_T0.0", "tid": "T14", "essai": 3, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "q8_0_T0.0", "tid": "T14", "essai": 4, "categorie": "AssertionError", "message": "assert ordre_guichet([3, 1, 2]) == [1, 2, 0]"}
+{"config": "q8_0_T0.0", "tid": "T15", "essai": 0, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}
+{"config": "q8_0_T0.0", "tid": "T15", "essai": 1, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}
+{"config": "q8_0_T0.0", "tid": "T15", "essai": 2, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}
+{"config": "q8_0_T0.0", "tid": "T15", "essai": 3, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}
+{"config": "q8_0_T0.0", "tid": "T15", "essai": 4, "categorie": "TypeError", "message": "TypeError: fin_reparation() missing 1 required positional argument: 'pause'"}

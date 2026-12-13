@@ -42,6 +42,6 @@
       "ouverture": "poids ouverts, données et code d entraînement publiés"
     }
   ],
-  "materiel": "PC portables Windows 11, 16 Go RAM : Intel Core i5-1235U et AMD Ryzen 5 5600H. Mesures du lot 3 sur le Ryzen, CPU seul (GPU non utilisé)",
+  "materiel": "PC portables Windows 11, 16 Go RAM : Intel Core i5-1235U et AMD Ryzen 5 5600H avec GPU NVIDIA GeForce RTX 3050 Laptop (4 Go VRAM). Mesures des lots 3 et 5 sur le Ryzen, avec le GPU (Ollama et torch)",
   "reproduction": "python scripts/reproduire.py --rapide"
 }

@@ -1,0 +1,40 @@
+## Recherche par type de question (lot 4)
+
+| config | type | n | rappel@1 | rappel@5 | MRR@10 |
+|---|---|---:|---:|---:|---:|
+| fenetre_bm25 | comparaison | 5 | 0.200 | 0.600 | 0.350 |
+| fenetre_bm25 | defaut | 6 | 0.333 | 0.667 | 0.458 |
+| fenetre_bm25 | ensemble | 34 | 0.265 | 0.441 | 0.346 |
+| fenetre_bm25 | exception | 8 | 0.625 | 0.625 | 0.641 |
+| fenetre_bm25 | parametre | 7 | 0.143 | 0.429 | 0.306 |
+| fenetre_bm25 | reformulation | 8 | 0.000 | 0.000 | 0.000 |
+| fenetre_dense | comparaison | 5 | 0.200 | 0.400 | 0.300 |
+| fenetre_dense | defaut | 6 | 0.333 | 0.500 | 0.417 |
+| fenetre_dense | ensemble | 34 | 0.412 | 0.529 | 0.468 |
+| fenetre_dense | exception | 8 | 0.625 | 0.750 | 0.677 |
+| fenetre_dense | parametre | 7 | 0.286 | 0.429 | 0.342 |
+| fenetre_dense | reformulation | 8 | 0.500 | 0.500 | 0.512 |
+| fenetre_rrf | comparaison | 5 | 0.400 | 0.600 | 0.483 |
+| fenetre_rrf | defaut | 6 | 0.333 | 0.667 | 0.450 |
+| fenetre_rrf | ensemble | 34 | 0.294 | 0.500 | 0.377 |
+| fenetre_rrf | exception | 8 | 0.625 | 0.750 | 0.666 |
+| fenetre_rrf | parametre | 7 | 0.143 | 0.571 | 0.306 |
+| fenetre_rrf | reformulation | 8 | 0.000 | 0.000 | 0.028 |
+| symbole_bm25 | comparaison | 5 | 0.400 | 0.800 | 0.558 |
+| symbole_bm25 | defaut | 6 | 0.500 | 0.667 | 0.542 |
+| symbole_bm25 | ensemble | 34 | 0.382 | 0.559 | 0.443 |
+| symbole_bm25 | exception | 8 | 0.625 | 0.750 | 0.650 |
+| symbole_bm25 | parametre | 7 | 0.429 | 0.714 | 0.548 |
+| symbole_bm25 | reformulation | 8 | 0.000 | 0.000 | 0.000 |
+| symbole_dense | comparaison | 5 | 0.200 | 0.800 | 0.435 |
+| symbole_dense | defaut | 6 | 0.500 | 0.833 | 0.625 |
+| symbole_dense | ensemble | 34 | 0.412 | 0.735 | 0.529 |
+| symbole_dense | exception | 8 | 0.625 | 0.875 | 0.692 |
+| symbole_dense | parametre | 7 | 0.143 | 0.571 | 0.288 |
+| symbole_dense | reformulation | 8 | 0.500 | 0.625 | 0.561 |
+| symbole_rrf | comparaison | 5 | 0.600 | 0.800 | 0.679 |
+| symbole_rrf | defaut | 6 | 0.500 | 0.667 | 0.604 |
+| symbole_rrf | ensemble | 34 | 0.353 | 0.588 | 0.461 |
+| symbole_rrf | exception | 8 | 0.500 | 0.875 | 0.594 |
+| symbole_rrf | parametre | 7 | 0.286 | 0.714 | 0.476 |
+| symbole_rrf | reformulation | 8 | 0.000 | 0.000 | 0.071 |

@@ -35,13 +35,16 @@ def ollama(chemin, donnees=None, delai=600):
         return json.loads(r.read())
 
 
+NUM_GPU = None  # None : GPU (RTX 3050 Laptop 4 Go) ; 0 : CPU seul avec --cpu
+
+
 def generer(modele, enonce, temperature, graine, num_predict=1024):
     t0 = time.perf_counter()
     r = ollama("/api/chat", {
         "model": modele, "stream": False, "think": False,
         "messages": [{"role": "system", "content": SYSTEME}, {"role": "user", "content": enonce}],
         "options": {"temperature": temperature, "seed": graine, "num_predict": num_predict, "num_ctx": 4096,
-                    "num_gpu": 0},  # inférence sur CPU, comme la machine décrite dans verifdoc.json
+                    **({} if NUM_GPU is None else {"num_gpu": NUM_GPU})},
     })
     latence = time.perf_counter() - t0
     return r["message"]["content"], latence, r
@@ -61,7 +64,10 @@ def main():
     ap.add_argument("--temperatures", type=float, nargs="+", default=[0.0, 0.4, 0.8, 1.2])
     ap.add_argument("--essais", type=int, default=5)
     ap.add_argument("--sortie", default=str(ROOT / "resultats/decodage.jsonl"))
+    ap.add_argument("--cpu", action="store_true", help="num_gpu: 0")
     a = ap.parse_args()
+    global NUM_GPU
+    NUM_GPU = 0 if a.cpu else None
 
     taches = [json.loads(l) for l in (ROOT / "data/taches.jsonl").read_text("utf-8").splitlines() if l.strip()]
     sortie = Path(a.sortie)
@@ -94,7 +100,7 @@ def main():
                         "sortie": texte, "etapes": 1, "latence_s": round(latence, 3),
                         "modele": a.modele, "quantification": info.get("quantization_level"),
                         "temperature": temp, "graine": 1000 + essai, "ollama": version,
-                        "tokens_sortie": n_tok, "debit_tok_s": round(n_tok / duree, 2) if duree else None,
+                        "tokens_sortie": n_tok, "materiel": "CPU" if NUM_GPU == 0 else "GPU", "debit_tok_s": round(n_tok / duree, 2) if duree else None,
                     }, ensure_ascii=False) + "\n")
                     f.flush()
                     print(f"{config} {t['id']} essai {essai}: {'OK' if ok else 'échec'} ({latence:.1f} s)", flush=True)
