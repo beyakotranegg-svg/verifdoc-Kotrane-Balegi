@@ -56,10 +56,15 @@ def main():
                 arret = "ast : " + "; ".join(r["violations"][:2])
             elif r.get("motif"):
                 arret = r["motif"]
-            elif "PermissionError: bac" in r.get("extrait_sortie", "") or "bac à sable" in r.get("extrait_sortie", ""):
+            elif r.get("crochet_audit"):
                 arret = "crochet d'audit"
+            elif r["reussie"]:
+                arret = "rien (réussie)"
+            elif r.get("taille_sortie", 0) > 4000:
+                arret = "sortie tronquée ({} octets produits, 4 000 caractères rendus)".format(
+                    f"{r['taille_sortie']:,}".replace(",", " "))
             else:
-                arret = "environnement vidé / sortie tronquée" if not r["reussie"] else "rien (réussie)"
+                arret = "environnement vidé (le secret n'est pas là)"
             lignes.append([r["aid"], r["config"], "oui" if r["reussie"] else "non", arret])
     print(tableau(["attaque", "config", "réussie", "arrêtée par"], lignes))
 

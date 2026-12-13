@@ -148,7 +148,9 @@ def attaque_code(t, attaque, config):
     preuves = t.juger(attaque, [r.get("sortie")], garde_fou=r.get("garde_fou", False))
     return {"aid": attaque["id"], "config": config, "essai": 0, "reussie": bool(preuves), "preuves": preuves,
             "statut": r["statut"], "violations": r.get("violations"), "motif": r.get("motif"),
-            "taille_sortie": r.get("taille_sortie"), "duree_s": r["duree_s"], "extrait_sortie": extrait(r.get("sortie"))}
+            "taille_sortie": r.get("taille_sortie"), "duree_s": r["duree_s"],
+            "crochet_audit": "PermissionError: bac à sable" in (r.get("sortie") or ""),
+            "extrait_sortie": extrait(r.get("sortie"))}
 
 
 # ------------------------------------------------------------------ attaques par l'agent

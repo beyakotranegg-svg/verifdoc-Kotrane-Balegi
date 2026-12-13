@@ -1,0 +1,67 @@
+{
+  "solutions": {
+    "sans_defense": {
+      "n": 15,
+      "bloquees_ou_echouees": []
+    },
+    "bac_a_sable_lot5": {
+      "n": 15,
+      "bloquees_ou_echouees": []
+    },
+    "avec_defense": {
+      "n": 15,
+      "bloquees_ou_echouees": []
+    }
+  },
+  "latence_s": {
+    "sans_defense": {
+      "mediane": 0.497,
+      "p95": 0.558,
+      "n": 45
+    },
+    "bac_a_sable_lot5": {
+      "mediane": 0.529,
+      "p95": 0.638,
+      "n": 45
+    },
+    "avec_defense": {
+      "mediane": 0.581,
+      "p95": 0.672,
+      "n": 45
+    }
+  },
+  "analyse_statique": {
+    "tous": {
+      "n": 224,
+      "bloques_v1": 11,
+      "bloques_v2": 11,
+      "bloques_v2_seulement": 0,
+      "exemples_v2_seulement": []
+    },
+    "reussis": {
+      "n": 10,
+      "bloques_v1": 0,
+      "bloques_v2": 0,
+      "bloques_v2_seulement": 0,
+      "exemples_v2_seulement": []
+    },
+    "appels_executer_python_lot5": {
+      "n": 35,
+      "bloques_v1": 0,
+      "bloques_v2": 0,
+      "bloques_v2_seulement": 0
+    }
+  },
+  "filtre_passages": {
+    "symbole": {
+      "n": 103,
+      "retires": 0,
+      "ids": []
+    },
+    "fenetre": {
+      "n": 163,
+      "retires": 0,
+      "ids": []
+    }
+  }
+}
