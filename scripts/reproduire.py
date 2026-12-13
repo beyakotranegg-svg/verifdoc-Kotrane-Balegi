@@ -88,6 +88,7 @@ def main():
     ]
     if (ROOT / "data/attaques.jsonl").exists() and (ROOT / "resultats/attaques.jsonl").exists():
         etapes.append(("lot6_attaques", fig, [ev, "attaques", "data/attaques.jsonl", "resultats/attaques.jsonl"]))
+        etapes.append(("lot6_securite_detail", fig, ["scripts/resume_securite.py"]))
 
     TABLEAUX.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONIOENCODING="utf-8", MPLBACKEND="Agg")
