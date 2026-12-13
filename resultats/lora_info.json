@@ -1,0 +1,52 @@
+{
+  "modele": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "materiel": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "device": "cpu",
+  "torch": "2.15.0+cu132",
+  "hyperparametres": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "lr": 0.0002,
+    "epoques": 3,
+    "lot": 4,
+    "eval_chaque": 15,
+    "etapes_max": null,
+    "n_test": null,
+    "max_tokens": 384,
+    "graine": 42
+  },
+  "matrices_adaptees": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "nb_matrices": 128,
+  "parametres_base": 361821120,
+  "parametres_entrainables_code": 1638400,
+  "parametres_entrainables_main": {
+    "d_model": 960,
+    "d_kv": 320,
+    "couches": 32,
+    "par_matrice": {
+      "q_proj": 15360,
+      "k_proj": 10240,
+      "v_proj": 10240,
+      "o_proj": 15360
+    },
+    "par_couche": 51200,
+    "total": 1638400
+  },
+  "part_entrainable": 0.004528204434279569,
+  "exemples": {
+    "train": 235,
+    "validation": 26,
+    "test": 30
+  },
+  "pas": 177,
+  "duree_entrainement_s": 3938.2,
+  "perte_val_avant": 1.8009657003111759,
+  "perte_val_apres": 0.5120475596627273
+}

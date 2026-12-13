@@ -59,3 +59,28 @@ qu'une hypothèse confirmée.
 - **Hypothèse (écrite avant le calcul)** : si un seuil absolu de log-probabilité séparait vrais et faux noms, on dépasserait 80 % de noms bien classés sur les 40.
 - **Résultat** : réfutée. Meilleur seuil 26/40 (65 %). 15 vrais noms sur 20 sont moins probables que le faux nom le plus probable. 5 des 16 succès par paire ont un écart < 0,2 nat.
 - **Décision** : la probabilité reste au plus un signal d'alerte ; l'existence d'un symbole sera vérifiée par introspection (`evaluer.py`, outils de l'agent) et par citation d'un passage.
+
+## 2026-12-13 · Membre B (Mariem BALEGI) · Décodage : pass@1 et pass@5 selon la température
+- **Contexte** : lot 3, LLM seul (sans RAG), `qwen3:1.7b` (Q4_K_M, Ollama 0.40.22, `think: false`, CPU), 15 tâches × 5 essais × 4 températures (0 ; 0,4 ; 0,8 ; 1,2), graines 1000 à 1004. Essai sur T01 et T13 : le modèle invente `simpy.now()` et `simpy.sleep()` et oublie `env` dans `Resource(...)`.
+- **Hypothèse (avant la mesure)** : pass@1 baisse quand la température monte (meilleur à T = 0, au plus 30 %) ; pass@5 est égal à pass@1 à T = 0 (5 sorties identiques), monte jusqu'à T = 0,8 (au moins +10 points sur pass@1) puis redescend à T = 1,2 quand les sorties deviennent incohérentes.
+- **Expérience** : `.venv/Scripts/python scripts/decodage.py --temperatures 0 0.4 0.8 1.2`, puis `python evaluer.py taches data/taches.jsonl resultats/decodage.jsonl --rejouer`.
+
+## 2026-12-13 · Membre B (Mariem BALEGI) · Quantification Q4_K_M contre Q8_0
+- **Contexte** : même modèle `qwen3:1.7b` en Q4_K_M (1,4 Go) et `qwen3:1.7b-q8_0` (2,2 Go), sur le CPU seul (AMD Ryzen 5 5600H, 16 Go, GPU désactivé).
+- **Hypothèse (avant la mesure)** : Q8_0 occupe environ 1,6 fois plus de mémoire (≈ 8,5 contre ≈ 4,9 bits par poids), génère 30 à 40 % moins de tokens/s (le décodage sur CPU est limité par la bande passante mémoire), et son pass@1 à T = 0 ne dépasse pas celui de Q4_K_M de plus d'une tâche sur 15.
+- **Expérience** : `scripts/decodage.py --modele qwen3:1.7b-q8_0 --prefixe q8_0 --temperatures 0` pour pass@1 ; `scripts/quantification.py` lancé seul (rien d'autre sur le CPU) pour débit, latence et mémoire.
+
+## 2026-12-13 · Membre B (Mariem BALEGI) · LoRA écrit à la main sur SmolLM2-360M-Instruct
+- **Contexte** : peft et trl ne sont pas installés ; le sujet autorise une boucle PyTorch. `scripts/lora.py` remplace `q_proj`, `k_proj`, `v_proj`, `o_proj` des 32 couches par W x + (α/r) B A x, poids de base gelés, perte sur les seuls tokens de l'assistant. 10 % de `train.jsonl` (26 exemples) gardés pour la validation, graine 42 ; les 30 exemples de test ne servent qu'à la mesure avant/après.
+- **Calcul à la main (avant le code)** : d_model = 960, 5 têtes KV de 64 → d_kv = 320. Par couche avec r = 8 : q 8·(960+960) = 15 360 ; k et v 8·(960+320) = 10 240 chacun ; o 15 360 ; soit 51 200 × 32 couches = **1 638 400** paramètres entraînables (0,45 % des 361,8 M).
+- **Vérification** : un essai de 3 pas affiche 1 638 400, identique au calcul. Sur cet essai, la base répond en prose et jamais en JSON (2/2).
+- **Choix** : r = 8, α = 16, dropout 0,05, AdamW lr 2e-4, échauffement 10 % puis décroissance linéaire, lots de 4, 3 époques, génération gloutonne, 384 tokens au plus. Hypothèse de format inchangée (entrée du 12/12).
+
+## 2026-12-13 · Membre B (Mariem BALEGI) · Résultats du lot 3 (décodage, quantification, LoRA)
+- **Commit des mesures** : `db285ff` + scripts du lot 3. Détail et figures : `resultats/lot3.md`.
+- **Décodage, hypothèse en partie réfutée.** pass@1 = 0,067 à T = 0 ; 0,4 ; 0,8, puis 0,080 à T = 1,2. pass@5 = 0,067, puis 0,133 à T = 1,2 (`evaluer.py taches … --rejouer`, 0 désaccord). Le plafond « pass@1 ≤ 30 % » est confirmé. La hausse de pass@5 jusqu'à T = 0,8 est réfutée : 13 tâches sur 15 ne sont jamais résolues, et la diversité (1,87 → 4,87 codes distincts par tâche) ne sert à rien quand aucune sortie plausible n'est juste. 345 échecs classés : erreurs d'API inventée (`TypeError` sur `Process`, `simpy.util`, `from simpy import any_of`) et logique fausse (`AssertionError`).
+- **Surprise** : à T = 0, les 5 graines ne donnent pas 5 codes identiques (1,87 distincts par tâche ; Q8_0 réussit T03 4 fois sur 5). « T = 0 donc déterministe » ne tient pas avec Ollama sur CPU.
+- **Quantification, hypothèse confirmée.** Mémoire `ollama ps` : 1,89 Go (Q4_K_M) contre 2,75 Go (Q8_0), soit 1,46 fois plus ; fichiers 1,36 contre 2,22 Go (1,63 fois). Débit de sortie : 24,5 contre 17,6 tok/s (−28 %, un peu sous la fourchette prévue de 30 à 40 %). pass@1 à T = 0 : 0,067 contre 0,120, moins d'une tâche d'écart. Le calcul tenseur par tenseur retrouve le fichier à 0,5 % près (1,353 et 2,214 Go).
+- **Erreur de mesure corrigée** : la première mesure de RSS ne comptait que les processus nommés « ollama » (+13 Mo, puis −1 Mo, des valeurs absurdes). Sous Windows, ce sont les processus `llama-server.exe` qui portent les poids. Script corrigé et mesure relancée.
+- **LoRA, hypothèse en partie réfutée.** JSON valide : 0 % avant, 83 % après (prévu > 90 %). Symboles existants : 79 % (prévu > 95 %). Les 5 symboles inexistants viennent tous des 6 questions `inexistant` : le modèle recopie le nom inventé dans `symboles`. Les 5 JSON invalides sont des boucles de génération sur des exemples `code`. Perte de validation : 1,80 → 0,51.
+- **Décision** : garder le LoRA pour le format, sans s'y fier pour les faits. Au lot 5, filtrer `symboles` par introspection après génération plutôt que compter sur l'adaptation. Pour un second essai, ajouter des exemples `inexistant` (32 sur 261 aujourd'hui) et une pénalité de répétition à la génération.

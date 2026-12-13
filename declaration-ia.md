@@ -24,3 +24,4 @@ Décrivez précisément un cas où une IA vous a proposé quelque chose de faux 
 raisonnement) et comment vous l'avez détecté. C'est exactement le problème que votre projet mesure.
 
 **Cas du 2026-12-12 (assistant IA, génération des données LoRA).** Dans un exemple de code sur `Resource.count`, l'IA a cité le symbole `simpy.Resource.queue` comme symbole existant. Le code s'exécutait (car `queue` est un attribut créé dans `__init__`, donc présent sur l'instance), mais `simpy.Resource.queue` ne se résout pas sur la classe : la vérification `symbole_existe` d'`evaluer.py`, appelée par le script avant d'écrire les données, a arrêté la génération (« symbole inexistant cité : simpy.Resource.queue »). Le symbole a été remplacé par `simpy.Resource.request`. C'est le même type d'erreur que celui que le projet mesure : un nom plausible, presque juste, qui n'est pas une API documentée de la classe.
+

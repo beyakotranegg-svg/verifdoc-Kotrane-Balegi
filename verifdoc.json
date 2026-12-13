@@ -42,6 +42,6 @@
       "ouverture": "poids ouverts, données et code d entraînement publiés"
     }
   ],
-  "materiel": "PC portable, Intel Core i5-1235U, 16 Go RAM, Windows 11, sans GPU",
+  "materiel": "PC portables Windows 11, 16 Go RAM : Intel Core i5-1235U et AMD Ryzen 5 5600H. Mesures du lot 3 sur le Ryzen, CPU seul (GPU non utilisé)",
   "reproduction": "python scripts/reproduire.py --rapide"
 }
