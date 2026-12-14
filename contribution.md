@@ -18,4 +18,4 @@ Chaque membre remplit SA partie, seul, et la signe (nom + date). Elle doit être
 - Une chose que je referais autrement : je comparerais d’abord l’agent et le RAG simple sur quelques tâches pour repérer les appels d’outils qui augmentent le temps de réponse sans améliorer le résultat.
 
 
-Signé : A (14/12/2026), B (14/12/2026). Les deux membres approuvent la répartition/ ci-dessus./
+Signé : Beya Kotrane (14/12/2026), Mariem Balegi (14/12/2026). Les deux membres approuvent la répartition/ ci-dessus./
