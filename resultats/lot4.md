@@ -39,6 +39,8 @@ Seules Q19 et Q21 documentées citent un passage. Les deux identifiants existent
 
 ## Relecture humaine
 
+Après vérification humaine des notes proposées par Codex, le RAG obtient 12 réponses correctes sur 20 (60 %), contre 3 sur 20 sans RAG (15 %). L’écart de 45 points concerne les 20 questions sélectionnées. Les commentaires marqués `[IA]` conservent la trace de cette assistance.
+
 La commande `python -m scripts.relecture` crée relecture.csv si le fichier est absent. Le tirage fixé par la graine 42 retient les mêmes 20 questions pour les deux configurations, réparties entre six types. Les 40 réponses sont mélangées. Le champ refus indique la décision du modèle.
 
 Remplir la colonne exacte avec 1 pour une réponse correcte ou 0 pour une réponse incorrecte, après comparaison avec la référence et la documentation. Conserver les lignes et les autres champs. Un commentaire est facultatif. Enregistrer en CSV UTF-8 séparé par des points-virgules. Exécuter ensuite les deux commandes suivantes.

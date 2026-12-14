@@ -1,6 +1,49 @@
 # verifdoc-Kotrane-Balegi
 Assistant local de documentation SimPy qui prouve ce qu'il affirme : RAG (BM25, dense, hybride RRF), agent avec outils et bac à sable sécurisé, LoRA et quantification, avec des mesures pour chaque étape. Projet LLM, ENSTA Bretagne
 
+## Installation
+
+### 1. Prérequis
+
+- Python 3.14.7 (version utilisée pour le projet)
+- Git pour cloner le dépôt
+- 16 Go de RAM recommandés
+- GPU NVIDIA facultatif pour les expériences qui proposent l'option `--cpu`
+- Ollama pour relancer les expériences de génération avec Qwen3
+
+### 2. Créer et activer l'environnement virtuel
+
+Depuis la racine du dépôt, dans PowerShell sous Windows, exécutez les commandes suivantes. Si le dossier `.venv` existe déjà, passez directement à la commande d'activation.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+### 3. Installer les dépendances
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+### 4. Installer les modèles de génération
+
+Pour reproduire les tableaux et figures à partir des résultats enregistrés, passez directement à l'étape 5. Pour relancer les expériences avec Qwen3, installez [Ollama](https://ollama.com/), puis téléchargez les deux versions du modèle.
+
+```powershell
+ollama pull qwen3:1.7b
+ollama pull qwen3:1.7b-q8_0
+```
+
+### 5. Vérifier l'installation
+
+```powershell
+python -c "import simpy; print(simpy.__version__)"
+python scripts/reproduire.py --rapide
+```
+
+La première commande doit afficher `4.1.2`. La seconde régénère les tableaux et les figures.
+
 ## Reproduire les tableaux et figures du rapport
 
 Aucun modèle n'est relancé : tout est recalculé à partir de `resultats/`. Le script se lance avec le Python qui a matplotlib ; il appelle de lui-même le `.venv` (ou `VERIFDOC_PY`) pour ce qui importe SimPy.
