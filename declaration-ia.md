@@ -19,7 +19,7 @@ Nombre de questions `origine: ia_relue` : 10 / 40 (25 %, à la limite) : Q01, Q0
 Tâches proposées par une IA : 4 / 15 (T11, T12, T14, T15, `origine: ia_relue`). Prises en charge par A, les quatre ont été vérifiées par le membre B.
 
 ## Rédaction du rapport
-Quelles parties ont été reformulées par une IA ? (les analyses, hypothèses et recommandations doivent venir de vous)
+Nous avons utilisé Codex pour structurer et rédiger le rapport en LaTeX à partir de nos résultats expérimentaux, ainsi que pour présenter les tableaux et organiser les annexes.
 
 ## Un exemple où l'IA s'est trompée
 Lors de la question Q37, l’IA a proposé d’utiliser store.clear() pour vider un Store. En comparant sa réponse avec la référence, nous avons constaté que cette méthode n’existe pas dans SimPy 4.1.2. Nous avons donc identifié une hallucination et attribué la note 0.
