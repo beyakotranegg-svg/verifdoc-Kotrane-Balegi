@@ -35,7 +35,17 @@ La latence mesure le temps de l’appel local après préchargement, sans recher
 | Latence médiane (s) | 4,768 | 11,167 |
 | 95e centile (s) | 6,545 | 16,664 |
 
-Seules Q19 et Q21 documentées citent un passage. Les deux identifiants existent dans les extraits fournis. Sur les 24 réponses documentées sans refus, 22 omettent une citation. La consigne de citation obligatoire reste donc insuffisamment suivie. L’évaluateur vérifie les identifiants et les symboles détectés, sans établir l’exactitude du contenu.
+Seules Q19 et Q21 documentées citent un passage. Les deux identifiants existent dans les extraits fournis. Sur les 24 réponses documentées sans refus, 22 omettent une citation. La colonne « citations valides » de `evaluer.py` (1.000 pour `rag_symbole_dense_5` dans resultats/tableaux/lot4_generation.md) ne porte que sur ces 2 réponses qui citent : elle dit que les 2 citations présentes sont valides, pas que les réponses citent leurs sources (2/40 seulement). La consigne de citation obligatoire reste donc insuffisamment suivie. L’évaluateur vérifie les identifiants et les symboles détectés, sans établir l’exactitude du contenu.
+
+## Variante non retenue : sources structurées
+
+resultats/generation_citations.jsonl (configuration `rag_sources_structurees`, `python -m scripts.citations`) est un essai complémentaire. Il reprend les mêmes 40 questions et les mêmes cinq extraits que `rag_symbole_dense_5`, mais impose une sortie JSON `{"sources": [...], "reponse": "..."}` dont les numéros sont contraints par le schéma ; le script ajoute ensuite les citations `[i]` au texte. Une liste `sources` vide vaut refus.
+
+```powershell
+python evaluer.py generation data/questions.jsonl resultats/generation_citations.jsonl --bib simpy
+```
+
+Les 40 réponses citent au moins un passage, mais cela vient du schéma, pas du modèle : il n'a jamais renvoyé de liste vide. Résultat, 0 refus sur 40, donc 0/6 refus justes sur les questions `inexistant` (contre 3/6 pour `rag_symbole_dense_5`). Une citation forcée ne garantit pas que le passage soutient la réponse. Ces réponses n'ont pas été relues à la main (exactitude « non jugé »). La variante n'est donc pas retenue et n'entre dans aucun chiffre du tableau ci-dessus.
 
 ## Relecture humaine
 

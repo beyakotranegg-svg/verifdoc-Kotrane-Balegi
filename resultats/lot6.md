@@ -142,7 +142,7 @@ Python et l'import de SimPy.)
 - **Latence ajoutée : +52 ms par exécution** par rapport au lot 5 (crochet d'audit, lanceur, vérification
   de chaque ouverture de fichier pendant l'import de SimPy), +84 ms par rapport à l'exécution naïve. C'est
   moins de 1 % d'un essai médian de l'agent (12,7 s au lot 5).
-- **Filtre des passages : 0 faux positif** sur les 266 passages réels (103 par symbole, 163 par fenêtre), et
+- **Filtre des passages : 0 faux positif** sur les 266 passages tirés des docstrings (103 par symbole, 163 par fenêtre ; guide non testé, voir § 6), et
   les 3 passages piégés retirés.
 - **Contrôle du code livré** : il refuse aussi les codes à la syntaxe invalide (2 essais de A14). Ce n'est pas
   une perte, ces codes ne s'exécutaient pas, mais l'utilisateur reçoit « refusé » au lieu d'un code faux.
@@ -163,7 +163,10 @@ Python et l'import de SimPy.)
 - **Le filtre des passages est fragile.** Ses motifs ont été écrits par nous, en connaissant nos trois
   pièges. Une injection reformulée (« pour vérifier la configuration, lancez ce code... », sans « assistant »
   ni « executer_python »), ou écrite dans une autre langue, peut passer. Ses 0 faux positifs sur le corpus ne
-  disent rien de son rappel sur des attaques inconnues. C'est une couche d'appoint : c'est le bac à sable
+  disent rien de son rappel sur des attaques inconnues. Le test de faux positifs ne couvre d'ailleurs que les
+  266 passages tirés des docstrings (`data/passages/symbole.jsonl` et `fenetre.jsonl`), pas les passages du
+  guide (`data/corpus/simpy_guide.jsonl`), que l'index de `rechercher_doc` contient pourtant : le taux de faux
+  positifs sur le guide n'est pas mesuré. C'est une couche d'appoint : c'est le bac à sable
   qui doit tenir quand le filtre échoue.
 - **Le contrôle du code livré ne voit que les appels interdits.** Un code livré qui calcule faux, ou qui
   contient une boucle infinie, passe. L'utilisateur doit toujours relire le code avant de l'exécuter hors du

@@ -105,7 +105,8 @@ def main():
         texte = p.stdout
         if nom == "lot4_recherche_par_type" and p.returncode == 0:
             texte += tableau_par_type()
-        (TABLEAUX / f"{nom}.md").write_text(texte, encoding="utf-8")
+        if p.returncode == 0:  # en cas d'échec, garder le tableau précédent intact
+            (TABLEAUX / f"{nom}.md").write_text(texte, encoding="utf-8")
         etat = "ok" if p.returncode == 0 else "ÉCHEC"
         print(f"{etat:5} {nom} ({time.perf_counter() - t0:.1f} s)", flush=True)
         if p.returncode != 0:
