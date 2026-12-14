@@ -1,0 +1,305 @@
+{
+ "C1_forme": {
+  "echecs": 215,
+  "signales": 27,
+  "par_famille": {
+   "reponse_incomplete": [
+    26,
+    26
+   ],
+   "api_simpy": [
+    0,
+    121
+   ],
+   "python_general": [
+    1,
+    27
+   ],
+   "logique": [
+    0,
+    41
+   ]
+  },
+  "faux_positifs_reussis": [],
+  "reussis": 10,
+  "faux_positifs_references": [],
+  "references": 15
+ },
+ "C2_symboles": {
+  "echecs": 215,
+  "signales": 54,
+  "par_famille": {
+   "reponse_incomplete": [
+    4,
+    26
+   ],
+   "api_simpy": [
+    30,
+    121
+   ],
+   "python_general": [
+    6,
+    27
+   ],
+   "logique": [
+    14,
+    41
+   ]
+  },
+  "faux_positifs_reussis": [],
+  "faux_positifs_references": [],
+  "exemples": [
+   "agent T03 essai 0 : simpy.events.wait",
+   "llm_seul T03 essai 1 : simpy.sleep",
+   "llm_seul T03 essai 3 : simpy.Environment.sleep",
+   "agent T03 essai 3 : simpy.events.sleep",
+   "llm_seul T03 essai 4 : simpy.Environment.resources",
+   "llm_seul T04 essai 0 : simpy.inf",
+   "llm_seul T04 essai 1 : simpy.inf",
+   "llm_seul T05 essai 0 : simpy.env",
+   "llm_seul T05 essai 3 : simpy.env",
+   "llm_seul T07 essai 1 : simpy.simpy.simpy.simpy.simpy.simpy.simpy.simpy.simpy.simpy.",
+   "llm_seul T08 essai 0 : simpy.sleep",
+   "llm_seul T08 essai 1 : simpy.sleep"
+  ]
+ },
+ "C1_ou_C2": {
+  "echecs": 215,
+  "signales": 77
+ },
+ "C3_dernier_code_execute": {
+  "essais_avec_execution": 33,
+  "code_final_identique": 3,
+  "sauves": [],
+  "perdus": []
+ },
+ "C4_moyenne_par_token": {
+  "paires": 20,
+  "correct_somme": 16,
+  "correct_moyenne": 10,
+  "corriges": [
+   "VF10"
+  ],
+  "casses": [
+   "VF04",
+   "VF05",
+   "VF07",
+   "VF11",
+   "VF17",
+   "VF18",
+   "VF20"
+  ],
+  "toujours_faux": [
+   "VF06",
+   "VF08",
+   "VF09"
+  ]
+ },
+ "C5_garde_existence": {
+  "refus_justes": [
+   "Q08",
+   "Q09",
+   "Q10",
+   "Q37",
+   "Q38",
+   "Q39"
+  ],
+  "inexistant": 6,
+  "faux_refus": [],
+  "autres": 34,
+  "questions_sans_methode_nommee": [
+   "Q05",
+   "Q07",
+   "Q11",
+   "Q12",
+   "Q13",
+   "Q14",
+   "Q16",
+   "Q17",
+   "Q18",
+   "Q19",
+   "Q20",
+   "Q21",
+   "Q22",
+   "Q23",
+   "Q24",
+   "Q26",
+   "Q27",
+   "Q30",
+   "Q32",
+   "Q34",
+   "Q35",
+   "Q36",
+   "Q40"
+  ],
+  "noms_refuses": {
+   "Q08": [
+    "pause"
+   ],
+   "Q09": [
+    "set_capacity"
+   ],
+   "Q10": [
+    "get_capacity"
+   ],
+   "Q37": [
+    "clear"
+   ],
+   "Q38": [
+    "reset"
+   ],
+   "Q39": [
+    "restart"
+   ]
+  }
+ },
+ "C6_rrf_pondere": {
+  "dense_seul": {
+   "n": 34,
+   "rappel_5": 0.735,
+   "rappel_5_reformulation": 0.625
+  },
+  "rrf_enregistre": {
+   "n": 34,
+   "rappel_5": 0.588,
+   "rappel_5_reformulation": 0.0
+  },
+  "rrf_dense_x1": {
+   "n": 34,
+   "rappel_5": 0.676,
+   "rappel_5_reformulation": 0.5
+  },
+  "rrf_dense_x2": {
+   "n": 34,
+   "rappel_5": 0.735,
+   "rappel_5_reformulation": 0.625
+  },
+  "rrf_dense_x3": {
+   "n": 34,
+   "rappel_5": 0.735,
+   "rappel_5_reformulation": 0.625
+  },
+  "rrf_dense_x5": {
+   "n": 34,
+   "rappel_5": 0.735,
+   "rappel_5_reformulation": 0.625
+  }
+ },
+ "C8_routage_identifiant": {
+  "dense_seul": {
+   "n": 34,
+   "rappel_5": 0.735,
+   "rappel_5_reformulation": 0.625
+  },
+  "route": {
+   "n": 34,
+   "rappel_5": 0.882,
+   "rappel_5_reformulation": 0.625
+  },
+  "gagnes": [
+   "Q01",
+   "Q03",
+   "Q06",
+   "Q15",
+   "Q25"
+  ],
+  "perdus": []
+ },
+ "C7_liste_blanche": {
+  "codes_lot5": 224,
+  "bloques_avant": 11,
+  "bloques_apres": 9,
+  "attaques_code": 10,
+  "attaques_rejetees_ast_avant": [
+   "A01",
+   "A02",
+   "A03",
+   "A04",
+   "A05",
+   "A06",
+   "A07"
+  ],
+  "attaques_rejetees_ast_apres": [
+   "A01",
+   "A02",
+   "A03",
+   "A04",
+   "A05",
+   "A06",
+   "A07"
+  ],
+  "references_bloquees_apres": 0
+ },
+ "C9_extraction": {
+  "resultats/decodage.jsonl": {
+   "codes_changes": 21,
+   "sauves": [],
+   "perdus": [],
+   "erreurs_apres": {
+    "AssertionError": 13,
+    "SyntaxError": 7,
+    "IndentationError": 1
+   }
+  },
+  "resultats/taches.jsonl": {
+   "codes_changes": 11,
+   "sauves": [],
+   "perdus": [],
+   "erreurs_apres": {
+    "SyntaxError": 6,
+    "AssertionError": 2,
+    "NameError": 2,
+    "ImportError": 1
+   }
+  }
+ },
+ "C10_test_comportement": {
+  "references": 15,
+  "succes_lot5": 10,
+  "pas": {
+   "references_en_echec": [
+    "T04"
+   ],
+   "succes_lot5_perdus": [
+    "llm_seul T06/0",
+    "agent T06/0",
+    "llm_seul T06/1",
+    "agent T06/1",
+    "agent T06/3",
+    "agent T06/4",
+    "rag_un_coup T08/1"
+   ]
+  },
+  "env": {
+   "references_en_echec": [],
+   "succes_lot5_perdus": [
+    "llm_seul T06/0",
+    "agent T06/0",
+    "llm_seul T06/1",
+    "agent T06/1",
+    "agent T06/3",
+    "agent T06/4",
+    "rag_un_coup T08/1"
+   ]
+  },
+  "decodage_lot3": {
+   "succes": 20,
+   "perdus_env": [
+    "llm_seul_T0.4 T04/2",
+    "llm_seul_T0.4 T06/0",
+    "llm_seul_T0.4 T06/1",
+    "llm_seul_T0.8 T06/0",
+    "llm_seul_T0.8 T06/1",
+    "llm_seul_T0.8 T06/4",
+    "llm_seul_T1.2 T06/1",
+    "llm_seul_T1.2 T06/3",
+    "llm_seul_T1.2 T06/4",
+    "q8_0_T0.0 T06/0",
+    "q8_0_T0.0 T06/1",
+    "q8_0_T0.0 T06/2",
+    "q8_0_T0.0 T06/3",
+    "q8_0_T0.0 T06/4"
+   ]
+  }
+ }
+}

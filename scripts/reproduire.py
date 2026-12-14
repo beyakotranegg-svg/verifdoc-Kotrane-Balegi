@@ -85,6 +85,7 @@ def main():
                                        "--bib", "simpy"]),
         ("lot5_taches", simpy_py, [ev, "taches", "data/taches.jsonl", "resultats/taches.jsonl", *rejeu]),
         ("lot5_agent_detail", simpy_py, ["scripts/resume_agent.py", *rejeu]),
+        ("lot7_erreurs", simpy_py, ["scripts/analyse_erreurs.py"]),
     ]
     if (ROOT / "data/attaques.jsonl").exists() and (ROOT / "resultats/attaques.jsonl").exists():
         etapes.append(("lot6_attaques", fig, [ev, "attaques", "data/attaques.jsonl", "resultats/attaques.jsonl"]))

@@ -12,6 +12,7 @@ Une déclaration complète n'est jamais pénalisée. Une déclaration absente ou
 | Assistant IA, le 2026-12-12 | double contrôle de T11 et T12 (vérifiées par le membre B) et proposition d'un test pour T11 | data/taches.jsonl | test ajouté `choisir([5], [(1, 2), (2, 6)]) == [(2, 6)]`, exécuté avec succès |
 | Assistant IA, le 2026-12-12 | tableaux chiffrés et texte ajoutés | resultats/tokenisation.md, data/SOURCES.md | chiffres recopiés de resultats/tokenisation.jsonl |
 
+
 ## Questions et tâches proposées par une IA
 Nombre de questions `origine: ia_relue` : 10 / 40 (25 %, à la limite) : Q01, Q02, Q33, Q34, Q35 (prises en charge par A, vérifiées par B) et Q36 à Q40 (prises en charge par B, vérifiées par A). Les 10 questions proposées par l'IA ont été relues par les deux membres du binôme. Nous avons vérifié leur pertinence et l'exactitude des réponses attendues en les comparant avec la documentation de SimPy 4.1.2.
 

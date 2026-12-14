@@ -54,7 +54,10 @@ def extraire_code(texte):
     blocs = re.findall(r"```(?:python|py)?[ \t]*\n(.*?)```", texte, flags=re.S)
     if blocs:
         return max(blocs, key=len).strip()
-    return texte.replace("```", "").strip()
+    # bloc ouvert mais jamais refermé (sortie coupée) : retirer aussi l'étiquette de langue. Avant le lot 7,
+    # le mot « python » restait en tête du code et faisait échouer l'essai (NameError), voir resultats/lot7.md.
+    texte = re.sub(r"```(?:python|py)?[ \t]*\n?", "", texte)
+    return texte.strip()
 
 
 def main():

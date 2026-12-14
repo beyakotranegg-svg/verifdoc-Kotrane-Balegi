@@ -83,3 +83,11 @@ python scripts/bac_a_sable.py                             # essais rapides du ba
 ```
 
 Les trajectoires complètes de l'agent (messages, appels d'outils, durées par étape) sont dans `resultats/trajectoires_agent.jsonl`.
+
+## Lot 7 : analyse d'erreurs (commandes)
+
+```
+.venv/Scripts/python scripts/analyse_erreurs.py     # environ 1 min, sans modèle : corrections C1 à C10 rejouées sur resultats/
+```
+
+Échecs analysés : `data/echecs_lot7.jsonl` ; chiffres : `resultats/corrections_lot7.json` ; analyse et recommandation : `resultats/lot7.md`.
